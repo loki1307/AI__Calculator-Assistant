@@ -5,7 +5,7 @@ import google.generativeai as genai
 app = Flask(__name__)
 
 # IMPORTANT: Insert your actual Gemini API key here
-API_KEY = os.environ.get("AIzaSyDErQePORMrJwqEYeHXGshbWl0TJ3q1zlg")
+API_KEY = os.environ.get("")
 model = genai.GenerativeModel('gemini-2.5-flash')
 
 # This serves your HTML page
